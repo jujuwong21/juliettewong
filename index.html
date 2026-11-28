@@ -7,12 +7,12 @@
     <link rel="icon" type="image/png" href="assets/images/favicon.png" />
     <meta
       name="description"
-      content="Personal website of Juliette Wong, a data quality analyst in New York."
+      content="Juliette Wong — data quality and financial data products in New York. Data Quality Analyst at OptionMetrics, formerly Mastercard, completing an MS in Analytics at Georgia Tech."
     />
     <meta property="og:title" content="Juliette Wong — Portfolio" />
     <meta
       property="og:description"
-      content="Personal website of Juliette Wong, a data quality analyst in New York."
+      content="Juliette Wong — data quality and financial data products in New York. Data Quality Analyst at OptionMetrics, formerly Mastercard, completing an MS in Analytics at Georgia Tech."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,13 +40,13 @@
     <main id="main">
       <section class="hero" id="top">
         <div class="hero-text">
-        <p class="hero-kicker">Data quality analyst · New York</p>
+        <p class="hero-kicker">Data quality &amp; financial data products · New York</p>
         <h1 class="hero-headline">
           Hi there, I'm<br /><span>Juliette Wong.</span>
         </h1>
         <p class="hero-sub">
-          Currently checking options data at OptionMetrics and finishing my
-          master's in analytics at Georgia Tech.
+          Currently evaluating data quality for options data products at
+          OptionMetrics and finishing a master's in analytics at Georgia Tech.
         </p>
         <a class="hero-scroll" href="#about">A bit about me &darr;</a>
         </div>
@@ -67,7 +67,8 @@
               I'm a data professional with a background spanning software
               engineering, analytics, and data quality. I'm currently a Data
               Quality Analyst at <strong>OptionMetrics</strong>, where I work on
-              the reliability and accuracy of historical options data products.
+              the reliability and accuracy of historical and intraday options
+              data products, including IvyDB US and IvyDB TradeFlow.
               Previously, I spent almost 5 years at Mastercard on Mastercard
               Intelligence Center, used by 2,000+ clients to understand
               portfolio performance.
@@ -112,21 +113,21 @@
             >
             <ul class="timeline-bullets">
               <li>
-                Lead data quality efforts for
+                Lead data quality for
                 <a
                   class="timeline-org"
                   href="https://www.businesswire.com/news/home/20260930904765/en/OptionMetrics-Launches-IvyDB-TradeFlow-Giving-Institutions-Insights-on-Buying-and-Selling-Order-Flow-Retail-Trading-Behavior-Participation-in-0DTE-Options-Trading"
                   target="_blank"
                   rel="noopener"
                   >IvyDB TradeFlow</a
-                >, OptionMetrics' intraday options order flow product,
-                validating trade classification, volume, and buy/sell pressure
-                data prior to release.
+                >, an intraday options order flow product, validating trade
+                classification, volume, and buy/sell pressure data using
+                Snowflake.
               </li>
               <li>
-                Investigate data anomalies and work with production pipelines to
-                identify and resolve quality issues across OptionMetrics'
-                options data and analytics products.
+                Investigate anomalies across production data pipelines using
+                SQL and Python, resolving root causes before issues reach
+                clients.
               </li>
             </ul>
           </li>
@@ -160,19 +161,25 @@
                 and digital payments data (~5M rows a day).
               </li>
               <li>
+                Led release planning with product and engineering leads for a
+                feature launch requiring synchronized application and database
+                schema changes, keeping shared environments backward compatible
+                and minimizing client disruption.
+              </li>
+              <li>
+                Redesigned the user acceptance testing process before releases
+                (outreach, bug triage, communications), increasing participant
+                engagement and shortening time to product sign-off.
+              </li>
+              <li>
                 Validated benchmarking metrics across 3 products with SQL and
                 root-caused calculation anomalies in ~15% of KPIs, documenting
                 each fix so it wouldn't happen again.
               </li>
               <li>
-                Cut reporting defects by 10% by catching cross-database
-                pipeline issues in Snowflake and Postgres before clients did.
-              </li>
-              <li>
-                Built Splunk and Mixpanel dashboards to track performance and
-                usage; the trends and pain points I surfaced to product and
-                business leads helped lift product usage 15% and reduce client
-                complaints 30%.
+                Built Splunk and Mixpanel dashboards; insights shared with
+                product and business leads informed roadmap priorities, helped
+                lift product usage 15% and reduce client complaints 30%.
               </li>
             </ul>
           </li>
@@ -199,6 +206,7 @@
             >
           </li>
         </ol>
+        <p class="tools-line">Tools: SQL · Python · R · Snowflake · Postgres · Splunk</p>
       </section>
 
       <section class="section education" id="education">
@@ -262,6 +270,7 @@
                 rel="noopener"
                 >Decoding Urban Noise in NYC 311 Data</a
               >
+              <p class="project-question">Where and when does New York get loud, and can we forecast it?</p>
               <p class="project-desc">
                 Ten years (18M+ rows) of 311 noise complaints, modeled with
                 tensor decomposition to forecast where and when the city gets
@@ -292,6 +301,7 @@
                 rel="noopener"
                 >UFC Fight Prediction and Analysis</a
               >
+              <p class="project-question">What makes people buy a pay-per-view fight?</p>
               <p class="project-desc">
                 Twenty years of fight records joined with pay-per-view sales to
                 find out what actually makes people buy a fight.
@@ -321,6 +331,7 @@
                 rel="noopener"
                 >Discrete Flu Epidemic Transmission</a
               >
+              <p class="project-question">How much do vaccination and classroom contact patterns change an outbreak?</p>
               <p class="project-desc">
                 A stochastic simulation of flu spreading through a 61-student
                 classroom, run 1,000 times to see how vaccination and contact

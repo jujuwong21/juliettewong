@@ -637,9 +637,25 @@ a.timeline-org:hover {
   color: var(--ink-soft);
 }
 
+.project-question {
+  margin: 0;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
 .project-meta {
   font-size: 0.82rem;
   color: var(--ink-faint);
+}
+
+.tools-line {
+  margin: 28px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.02em;
 }
 
 @media (max-width: 480px) {
